@@ -1,0 +1,17 @@
+{
+  "name": "@gbh-defence/academy-book-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HTML and CSS source plus a reproducible PDF builder for the GBH Academy product book.",
+  "scripts": {
+    "build": "node scripts/build-pdf.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "pdf-lib": "1.17.1",
+    "puppeteer": "25.9.0"
+  }
+}
